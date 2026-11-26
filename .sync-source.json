@@ -1,8 +1,8 @@
 {
   "repository": "nocobase/nocobase",
   "ref": "v3",
-  "commit": "a727ebe5d67908a213cad3b2e024ecd00fe449b3",
-  "tree": "f6431bb0880bd3067e0c5aef42bb44ce5a84a372",
+  "commit": "001afbfae4837d1d5d2566234c3ad7ea4a49db9a",
+  "tree": "66f86b7dfaeea87d8954b833159552868a4d38f5",
   "aliases": {
     "nocobase-plugin-development": "nocobase-app-plugin-development"
   }
